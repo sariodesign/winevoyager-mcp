@@ -34,7 +34,7 @@ export const REGIONS = [
 ] as const
 
 export const COLORS = ['red', 'white', 'rose'] as const
-export const CLASSIFICATIONS = ['DOCG', 'DOC'] as const
+export const CLASSIFICATIONS = ['DOCG', 'DOC', 'IGT'] as const
 
 /** Denominations returned with the full record even without an API key. */
 export const SHOWCASE_IDS = [
