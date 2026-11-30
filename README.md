@@ -2,7 +2,7 @@
 
 [![WineVoyager MCP server](https://glama.ai/mcp/servers/sariodesign/winevoyager-mcp/badges/score.svg)](https://glama.ai/mcp/servers/sariodesign/winevoyager-mcp)
 
-An [MCP](https://modelcontextprotocol.io) server that lets AI assistants answer questions about **Italian DOP wine denominations (DOCG and DOC)** with verified data instead of guesses: regions, provinces, colours, wine types, grapes with minimum and maximum percentages, production methods and the official source of each record.
+An [MCP](https://modelcontextprotocol.io) server that lets AI assistants answer questions about **Italian wine denominations: DOP (DOCG and DOC) and IGP (IGT)** with verified data instead of guesses: regions, provinces, colours, wine types, grapes with minimum and maximum percentages, production methods and the official source of each record.
 
 The data comes from the [WineVoyager API](https://api.winevoyager.tours/docs), read from the official MASAF disciplinari and cross-checked with the EU eAmbrosia register.
 
@@ -40,10 +40,10 @@ Requires Node.js 20 or later.
 
 | Tool | What it does |
 | --- | --- |
-| `search_denominations` | Find denominations by partial name (accents ignored), region, province, colour or DOCG/DOC. Returns ids; page through everything with `offset`. |
+| `search_denominations` | Find denominations by partial name (accents ignored), region, province, colour or classification (DOCG, DOC, IGT). Returns ids; page through everything with `offset`. |
 | `get_denomination` | Full record of one denomination: wine types, grapes with min/max %, methods, official source. |
 | `find_denominations_by_grape` | Which denominations name a grape variety, optionally with a minimum percentage. |
-| `list_regions` | The 20 Italian regions with their number of DOCG and DOC and the provinces where they are produced. |
+| `list_regions` | The 20 Italian regions with their number of DOCG, DOC and IGT and the provinces where they are produced. |
 
 Example questions: *"Which grapes are allowed in Taurasi?"*, *"Which DOCG are made in the province of Cuneo?"*, *"Which region has the most DOCG?"*, *"Where must Sangiovese be at least 80%?"*.
 

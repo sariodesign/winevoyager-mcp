@@ -27,7 +27,7 @@ export interface Denomination {
     id: string
     ea_code: string
     name: string
-    classification: 'DOC' | 'DOCG'
+    classification: 'DOC' | 'DOCG' | 'IGT'
     regions: string[]
     provinces: string[]
     recognition_year: number
